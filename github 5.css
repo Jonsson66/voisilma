@@ -1,0 +1,74 @@
+:root{--text:#f5efe0;--bg:#1e2b42;--accent:#f2b544;--surface:#263754;--line:rgba(245,239,224,.3);--error:#ffb4a6}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:100%;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:1.125rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.2;margin:0 0 .6rem}
+h1{font-size:clamp(2rem,6vw,3.4rem)}
+h2{font-size:clamp(1.5rem,4vw,2rem)}
+h3{font-size:1.25rem}
+p{margin:0 0 1rem;max-width:42rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--bg);padding:.75rem 1rem;z-index:10}
+.skip:focus{left:1rem;top:1rem}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding-top:1rem;padding-bottom:1rem}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font:700 1.6rem "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color:var(--text);text-decoration:none}
+.brand i{width:1.1rem;height:1.1rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+nav a{color:var(--text);display:inline-block;padding:.5rem 0;text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover{border-bottom-color:var(--line)}
+nav a[aria-current="page"]{border-bottom-color:var(--accent);font-weight:700}
+main{padding:2.5rem 0 3.5rem}
+.hero{display:grid;gap:2rem;align-items:center;grid-template-columns:1fr}
+.eye{width:clamp(7rem,24vw,13rem);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 34%,#ffd98a 0 13%,var(--accent) 14%)}
+@media(min-width:44rem){.hero{grid-template-columns:1fr auto}}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);font:700 1rem/1.2 system-ui,sans-serif;padding:.9rem 1.25rem;border:2px solid var(--accent);border-radius:.4rem;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--text);border-color:var(--text)}
+.btn.alt{background:transparent;color:var(--text);border-color:var(--text)}
+.btn.alt:hover{border-color:var(--accent);color:var(--accent)}
+.info{display:grid;gap:2rem;margin-top:3rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.info section{border-top:3px solid var(--accent);padding-top:1rem}
+fieldset{border:1px solid var(--line);border-radius:.5rem;padding:1rem 1.25rem;margin:0 0 1.5rem;background:var(--surface)}
+legend{font-weight:700;padding:0 .5rem}
+.checks{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+.checks label{display:flex;align-items:center;gap:.6rem;padding:.5rem 0;cursor:pointer}
+input[type=checkbox]{width:1.5rem;height:1.5rem;accent-color:var(--accent);flex:none}
+.status{font-weight:700;min-height:1.65em}
+.note{border-left:4px solid var(--accent);padding-left:1rem;max-width:42rem}
+.ryhma{margin-top:2.5rem}
+.tuotteet{list-style:none;margin:0;padding:0}
+.tuote{border-top:1px solid var(--line);padding:1rem 0}
+.tuote .rivi{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem}
+.tuote h4{margin:0;font-size:1.15rem}
+.hinta{font-weight:700;color:var(--accent);white-space:nowrap}
+.tuote p{margin:.25rem 0 0;font-size:1rem}
+.allergeenit{color:var(--text)}
+.allergeenit b{font-weight:700}
+table{border-collapse:collapse;width:100%;max-width:34rem}
+caption{text-align:left;font-weight:700;padding-bottom:.5rem}
+th,td{text-align:left;padding:.75rem .5rem;border-top:1px solid var(--line)}
+th{font-weight:600}
+.lomake{max-width:36rem}
+.kentta{margin-bottom:1.25rem}
+.kentta>label,.kentta>.otsikko{display:block;font-weight:700;margin-bottom:.35rem}
+.vihje{font-size:1rem;font-weight:400;opacity:.85}
+input[type=text],input[type=tel],input[type=email],input[type=date],input[type=number],select,textarea{width:100%;font:inherit;color:var(--text);background:var(--surface);border:2px solid var(--line);border-radius:.4rem;padding:.7rem .8rem}
+input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--error);border-width:3px}
+select option{background:var(--surface);color:var(--text)}
+.virhe{color:var(--error);font-weight:700;margin:.35rem 0 0;font-size:1rem}
+.yhteenveto{border:3px solid var(--error);border-radius:.5rem;padding:1rem 1.25rem;margin-bottom:1.5rem;max-width:36rem}
+.yhteenveto h2{font-size:1.25rem;color:var(--error)}
+.yhteenveto ul{margin:0;padding-left:1.25rem}
+.yhteenveto a{color:var(--text)}
+.valmis{border:3px solid var(--accent);border-radius:.5rem;padding:1.25rem 1.5rem;max-width:36rem}
+.valmis dl{margin:1rem 0}
+.valmis dt{font-weight:700}
+.valmis dd{margin:0 0 .6rem}
+footer.site{border-top:1px solid var(--line);padding:1.5rem 0;font-size:1rem}
+footer.site p{margin:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

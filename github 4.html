@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tilaa kakku – Leipomo-kahvila Voisilmä</title>
+<meta name="description" content="Tee kakkutilauspyyntö juhliin. Voisilmä vahvistaa tilauksen puhelimitse.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#sisalto">Siirry sisältöön</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Voisilmä</a>
+<nav aria-label="Päävalikko"><ul>
+<li><a href="index.html">Etusivu</a></li>
+<li><a href="menu.html">Menu ja allergeenit</a></li>
+<li><a href="aukioloajat.html">Aukioloajat</a></li>
+<li><a href="tilaus.html" aria-current="page">Tilaa kakku</a></li>
+</ul></nav>
+</div></header>
+<main id="sisalto"><div class="wrap">
+<h1>Tilaa kakku juhliin</h1>
+<p>Täytä pyyntö, niin soitamme sinulle ja vahvistamme tilauksen. Tähdellä (*) merkityt kentät ovat pakollisia.</p>
+<div id="yhteenveto" class="yhteenveto" tabindex="-1" hidden></div>
+<form id="tilaus" class="lomake" novalidate>
+<div class="kentta"><label for="nimi">Nimi *</label><input type="text" id="nimi" name="nimi" autocomplete="name" aria-describedby="e-nimi"><p class="virhe" id="e-nimi" hidden></p></div>
+<div class="kentta"><label for="puhelin">Puhelinnumero * <span class="vihje">(soitamme tähän vahvistaaksemme tilauksen)</span></label><input type="tel" id="puhelin" name="puhelin" autocomplete="tel" inputmode="tel" aria-describedby="e-puhelin"><p class="virhe" id="e-puhelin" hidden></p></div>
+<div class="kentta"><label for="sposti">Sähköposti <span class="vihje">(valinnainen)</span></label><input type="email" id="sposti" name="sposti" autocomplete="email" aria-describedby="e-sposti"><p class="virhe" id="e-sposti" hidden></p></div>
+<div class="kentta"><label for="paiva">Päivä, jolloin kakku haetaan *</label><input type="date" id="paiva" name="paiva" aria-describedby="e-paiva"><p class="virhe" id="e-paiva" hidden></p></div>
+<div class="kentta"><label for="maara">Montako annosta *</label><input type="number" id="maara" name="maara" min="1" max="100" inputmode="numeric" aria-describedby="e-maara"><p class="virhe" id="e-maara" hidden></p></div>
+<div class="kentta"><label for="maku">Kakun maku *</label>
+<select id="maku" name="maku" aria-describedby="e-maku"><option value="">Valitse maku</option><option>Mansikka-vanilja</option><option>Suklaa</option><option>Voisilmä-täytekakku</option><option>Juustokakku</option><option>En tiedä vielä, kerron puhelimessa</option></select><p class="virhe" id="e-maku" hidden></p></div>
+<fieldset><legend>Vieraiden allergiat</legend>
+<div class="checks">
+<label><input type="checkbox" name="allergia" value="gluteeni"> Gluteeni</label>
+<label><input type="checkbox" name="allergia" value="laktoosi"> Laktoosi</label>
+<label><input type="checkbox" name="allergia" value="pähkinät"> Pähkinät</label>
+<label><input type="checkbox" name="allergia" value="kananmuna"> Kananmuna</label>
+</div></fieldset>
+<div class="kentta"><label for="lisa">Lisätiedot <span class="vihje">(valinnainen)</span></label><textarea id="lisa" name="lisa" rows="4" maxlength="500"></textarea></div>
+<button type="submit" class="btn">Lähetä tilauspyyntö</button>
+</form>
+<div id="valmis" class="valmis" tabindex="-1" role="status" hidden></div>
+<script src="tilaus.js"></script>
+</div></main>
+<footer class="site"><div class="wrap"><p>Leipomo-kahvila Voisilmä, Seinäjoen keskusta. Leivomme kaiken itse joka aamu.</p></div></footer>
+</body></html>

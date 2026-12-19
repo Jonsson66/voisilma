@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu ja allergeenit – Leipomo-kahvila Voisilmä</title>
+<meta name="description" content="Voisilmän menu. Suodata tuotteet gluteenin, laktoosin, pähkinöiden ja kananmunan mukaan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#sisalto">Siirry sisältöön</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><i aria-hidden="true"></i>Voisilmä</a>
+<nav aria-label="Päävalikko"><ul>
+<li><a href="index.html">Etusivu</a></li>
+<li><a href="menu.html" aria-current="page">Menu ja allergeenit</a></li>
+<li><a href="aukioloajat.html">Aukioloajat</a></li>
+<li><a href="tilaus.html">Tilaa kakku</a></li>
+</ul></nav>
+</div></header>
+<main id="sisalto"><div class="wrap">
+<h1>Menu ja allergeenit</h1>
+<p>Jokaisen tuotteen allergeenit on kerrottu tekstillä. Voit myös suodattaa menun.</p>
+<noscript><p class="note">Suodatus vaatii JavaScriptin. Kaikki tuotteet ja niiden allergeenit on listattu alla.</p></noscript>
+<form id="suodatin" hidden>
+<fieldset>
+<legend>Valitse, mitä sinun pitää välttää</legend>
+<div class="checks">
+<label><input type="checkbox" name="va" value="gluteeni"> Gluteeni</label>
+<label><input type="checkbox" name="va" value="laktoosi"> Laktoosi</label>
+<label><input type="checkbox" name="va" value="pahkinat"> Pähkinät</label>
+<label><input type="checkbox" name="va" value="kananmuna"> Kananmuna</label>
+</div>
+</fieldset>
+<p><button type="button" class="btn alt" id="tyhjenna">Tyhjennä valinnat</button></p>
+</form>
+<p id="tulos" class="status" role="status" aria-live="polite"></p>
+<p class="note">Leivomme kaiken samassa keittiössä, joten pieniä jäämiä voi päätyä mihin tahansa tuotteeseen. Jos allergiasi on vakava, kysy aina henkilökunnalta.</p>
+
+<!-- TARKISTA: tuotteet, hinnat ja allergeenit ovat esimerkkejä. Hanna vahvistaa ne ennen julkaisua. -->
+<section class="ryhma" aria-labelledby="g1"><h2 id="g1">Leivonnaiset</h2><ul class="tuotteet">
+<li class="tuote" data-allergeenit="gluteeni laktoosi kananmuna"><div class="rivi"><h4>Kardemummapulla</h4><span class="hinta">3,80 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni, laktoosi, kananmuna</p></li>
+<li class="tuote" data-allergeenit="gluteeni laktoosi"><div class="rivi"><h4>Voisilmä-croissant</h4><span class="hinta">4,20 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni, laktoosi</p></li>
+<li class="tuote" data-allergeenit="gluteeni laktoosi pahkinat kananmuna"><div class="rivi"><h4>Mantelicroissant</h4><span class="hinta">4,90 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni, laktoosi, pähkinät (mantelit), kananmuna</p></li>
+<li class="tuote" data-allergeenit="gluteeni"><div class="rivi"><h4>Karjalanpiirakka</h4><span class="hinta">2,90 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni</p></li>
+<li class="tuote" data-allergeenit="gluteeni"><div class="rivi"><h4>Kaurakeksi, vegaaninen</h4><span class="hinta">2,80 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni</p></li>
+<li class="tuote" data-allergeenit="laktoosi kananmuna"><div class="rivi"><h4>Suklaabrownie, jauhoton</h4><span class="hinta">4,50 €</span></div><p class="allergeenit"><b>Sisältää:</b> laktoosi, kananmuna</p></li>
+<li class="tuote" data-allergeenit="laktoosi kananmuna"><div class="rivi"><h4>Marjapavlova</h4><span class="hinta">5,20 €</span></div><p class="allergeenit"><b>Sisältää:</b> laktoosi, kananmuna</p></li>
+<li class="tuote" data-allergeenit="gluteeni laktoosi kananmuna"><div class="rivi"><h4>Juustokakkupala</h4><span class="hinta">5,50 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni, laktoosi, kananmuna</p></li>
+</ul></section>
+<section class="ryhma" aria-labelledby="g2"><h2 id="g2">Suolaiset</h2><ul class="tuotteet">
+<li class="tuote" data-allergeenit="gluteeni laktoosi"><div class="rivi"><h4>Juusto-kinkkusämpylä</h4><span class="hinta">5,90 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni, laktoosi</p></li>
+<li class="tuote" data-allergeenit="gluteeni laktoosi"><div class="rivi"><h4>Lohi-ruisleipä</h4><span class="hinta">7,50 €</span></div><p class="allergeenit"><b>Sisältää:</b> gluteeni, laktoosi</p></li>
+<li class="tuote" data-allergeenit=""><div class="rivi"><h4>Kasviskeitto</h4><span class="hinta">7,90 €</span></div><p class="allergeenit">Ei sisällä gluteenia, laktoosia, pähkinöitä eikä kananmunaa.</p></li>
+</ul></section>
+<section class="ryhma" aria-labelledby="g3"><h2 id="g3">Juomat</h2><ul class="tuotteet">
+<li class="tuote" data-allergeenit=""><div class="rivi"><h4>Suodatinkahvi</h4><span class="hinta">3,20 €</span></div><p class="allergeenit">Ei sisällä gluteenia, laktoosia, pähkinöitä eikä kananmunaa.</p></li>
+<li class="tuote" data-allergeenit=""><div class="rivi"><h4>Tee</h4><span class="hinta">3,20 €</span></div><p class="allergeenit">Ei sisällä gluteenia, laktoosia, pähkinöitä eikä kananmunaa.</p></li>
+<li class="tuote" data-allergeenit="laktoosi"><div class="rivi"><h4>Cappuccino</h4><span class="hinta">4,20 €</span></div><p class="allergeenit"><b>Sisältää:</b> laktoosi</p></li>
+<li class="tuote" data-allergeenit="laktoosi"><div class="rivi"><h4>Kaakao</h4><span class="hinta">4,00 €</span></div><p class="allergeenit"><b>Sisältää:</b> laktoosi</p></li>
+</ul></section>
+<script src="menu.js"></script>
+</div></main>
+<footer class="site"><div class="wrap"><p>Leipomo-kahvila Voisilmä, Seinäjoen keskusta. Leivomme kaiken itse joka aamu.</p></div></footer>
+</body></html>
